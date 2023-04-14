@@ -1,0 +1,2 @@
+## Disclaimer
+**This website only serves as a reference for linking and connecting Plextv to your devices. The use of Plextv's name, logo, trademarks, and images is solely for reference purposes and does not imply that we have any business affiliation with Plextv. Plextv trademarks, names, logos, and images are owned by their respective owners. We have no link or association with any of these brands or outside organizations, and we only provide aid for the product concerns our clients face. You may activate your device on the PlexTV official website.**
